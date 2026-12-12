@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.1",
-    "downloadUrl":  "https://github.com/sh9k/SHNK-PUBG/releases/download/v1.1.1/3MO_SHNK.exe",
-    "sha256":  "48ce51735311d554c600dad1136a7e6e2227c02055a82fff9a64a8c1a73668a1",
-    "notes":  "• إصلاح كراش خدمة الميديا (android.process.media OutOfMemoryError) على محاكي Gameloop 32-bit عند نقل ملفات OBB للنسخة الكورية\n• تحديث شاشة المحاكي الرئيسية تلقائياً بعد التثبيت لإظهار أيقونة اللعبة فوراً وتشغيلها تلقائياً\n• استبعاد نسخ ADB القديمة (1.0.31) الخاصة بمحاكي كيم لوب لمنع فشل التثبيت",
-    "mandatory":  false,
-    "minVersion":  "1.0.0"
+  "version": "1.2.0",
+  "downloadUrl": "https://github.com/sh9k/SHNK-PUBG/releases/download/v1.2.0/3MO_SHNK.exe",
+  "sha256": "6a2861c6d1e23aba2ea73eb3a6dc05c1a71d40a2e1505f80cf9c61782aea0448",
+  "notes": "• إضافة واجهة تفعيل والتحقق من مفتاح الترخيص قبل تشغيل SHNK PUBG\n• تشغيل التطبيق تلقائياً بصلاحيات المسؤول (Administrator)\n• حفظ مفتاح الترخيص بشكل مشفّر للدخول التلقائي مع خيار تبديل المفتاح من الواجهة",
+  "mandatory": false,
+  "minVersion": "1.0.0"
 }
